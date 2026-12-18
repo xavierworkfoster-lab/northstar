@@ -1,0 +1,24 @@
+<section id="skills" class="section skills-section" aria-labelledby="skills-title">
+  <div class="wrap">
+    <div class="section-heading">
+      <h2 id="skills-title">My Skills</h2>
+      <p class="section-intro">
+        Explore the technology tags on my <a href="#projects">five project cards</a>
+        and the delivery practices in <a href="#approach">How I Work</a>.
+      </p>
+    </div>
+    <div class="stack-grid">
+      @for (group of skillGroups; track group.title) {
+        <article class="stack-card">
+          <h3>{{ group.title }}</h3>
+          <p>{{ group.description }}</p>
+          <ul class="tag-list skill-tags" role="list">
+            @for (skill of group.skills; track skill) {
+              <li><span>{{ skill }}</span></li>
+            }
+          </ul>
+        </article>
+      }
+    </div>
+  </div>
+</section>

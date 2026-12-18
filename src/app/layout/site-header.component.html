@@ -1,0 +1,27 @@
+<header class="site-header">
+  <a class="wordmark" href="#home" aria-label="Zhang Guoqiang, home" (click)="closeMenu()">
+    ZG<span>.</span>
+  </a>
+  <button
+    class="menu-toggle"
+    type="button"
+    (click)="menuOpen = !menuOpen"
+    [attr.aria-expanded]="menuOpen"
+    aria-controls="main-navigation"
+    aria-label="Toggle navigation"
+  >
+    <span></span>
+    <span></span>
+  </button>
+  <nav id="main-navigation" [class.open]="menuOpen" aria-label="Main navigation">
+    <a href="#about" (click)="closeMenu()">About Me</a>
+    <a href="#projects" (click)="closeMenu()">Projects</a>
+    <a href="#skills" (click)="closeMenu()">Skills</a>
+    <a href="#experience" (click)="closeMenu()">Experience</a>
+    <a href="#education" (click)="closeMenu()">Education</a>
+    <a href="#approach" (click)="closeMenu()">How I work</a>
+    <a class="nav-contact" href="#contact" (click)="closeMenu()">
+      Contact <span aria-hidden="true">↗</span>
+    </a>
+  </nav>
+</header>

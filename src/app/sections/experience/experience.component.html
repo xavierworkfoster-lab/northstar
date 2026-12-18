@@ -1,0 +1,15 @@
+<section id="experience" class="section wrap" aria-labelledby="experience-title">
+  <div class="section-heading">
+    <h2 id="experience-title">My Experience</h2>
+  </div>
+
+  <ol class="background-list reference-role-list" role="list">
+    @for (role of referenceRoles; track role.title) {
+      <li class="background-card">
+        <p class="role-dates">{{ role.dates }} · Contract</p>
+        <h3>{{ role.title }}</h3>
+        <p>{{ role.organization }}</p>
+      </li>
+    }
+  </ol>
+</section>

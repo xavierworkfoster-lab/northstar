@@ -1,0 +1,39 @@
+.background-list {
+  display: grid;
+  max-width: 760px;
+  gap: 16px;
+  margin-inline-start: 6px;
+  padding-inline-start: 26px;
+  border-inline-start: 1px solid #dcd8f3;
+}
+
+.background-card {
+  position: relative;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: var(--white);
+  padding: clamp(18px, 3vw, 28px);
+}
+
+.background-card::before {
+  position: absolute;
+  inset-block-start: 29px;
+  inset-inline-start: -32px;
+  width: 11px;
+  height: 11px;
+  border: 2px solid var(--paper);
+  border-radius: 50%;
+  background: var(--accent);
+  content: '';
+}
+
+.background-card h3 {
+  margin: 0 0 7px;
+  font-size: 17px;
+}
+
+.background-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}

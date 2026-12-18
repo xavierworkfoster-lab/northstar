@@ -1,0 +1,38 @@
+<section id="projects" class="section wrap" aria-labelledby="projects-title">
+  <div class="section-heading">
+    <h2 id="projects-title">My Projects</h2>
+  </div>
+
+  <ul class="project-grid" aria-labelledby="projects-title" role="list">
+    @for (project of projects; track project.name) {
+      <li class="project-card">
+        <a
+          class="project-screenshot"
+          [href]="project.screenshot.src"
+          [attr.aria-label]="'View screenshot: ' + project.screenshot.alt + ' (opens in a new tab)'"
+          target="_blank"
+          rel="noopener"
+        >
+          <img
+            [src]="project.screenshot.src"
+            [alt]="project.screenshot.alt"
+            [width]="project.screenshot.width"
+            [height]="project.screenshot.height"
+            loading="lazy"
+            decoding="async"
+          >
+          <span class="screenshot-action" aria-hidden="true">↗</span>
+        </a>
+
+        <h3>{{ project.name }}</h3>
+        <p class="project-description">{{ project.description }}</p>
+
+        <ul class="tag-list project-technologies" aria-label="Technology tags" role="list">
+          @for (technology of project.technologies; track technology) {
+            <li><span>{{ technology }}</span></li>
+          }
+        </ul>
+      </li>
+    }
+  </ul>
+</section>

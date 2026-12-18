@@ -1,0 +1,16 @@
+.reference-role-list {
+  margin-block: 0;
+  padding-inline-end: 0;
+  list-style: none;
+}
+
+.reference-role-list h3 {
+  margin: 4px 0;
+  font-size: 17px;
+}
+
+.reference-role-list .role-dates {
+  color: var(--accent-dark);
+  font-size: 12px;
+  font-weight: 700;
+}
